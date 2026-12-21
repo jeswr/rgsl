@@ -46,7 +46,7 @@
     "pre-commit": "^2.0.0",
     "semantic-release": "^26.0.1",
     "ts-jest": "^29.4.15",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "antlr4ts": "^0.5.0-alpha.4",
     "antlr4ts-cli": "^0.5.0-alpha.4",
     "@types/n3": "^1.26.6"
